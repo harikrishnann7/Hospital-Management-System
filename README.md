@@ -51,3 +51,16 @@ using PHP, Apache, and Amazon RDS MySQL.
 Harikrishnan S
 
 GitHub: https://github.com/harikrishnann7
+
+## License and Ownership
+
+Copyright (c) 2026 Harikrishnan S.
+All Rights Reserved.
+
+This project is proprietary software developed and
+maintained by Harikrishnan S.
+
+Unauthorized copying, modification, redistribution,
+and commercial use are prohibited.
+
+See the LICENSE file for complete terms.
