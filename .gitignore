@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive configurations
+*.ini
+!*.example.ini
+ownership.php.local
+
+# Certificates and private keys
+*.pem
+*.key
+*.ppk
+*.crt
+
+# Patient data
+uploads/
+storage/
+backups/
+exports/
+
+# Database backups
+*.sql
+!database/schema.sql
+*.dump
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
+
+# AWS credentials
+.aws/
+
+# SSL verification
+.well-known/
+
+# Dependencies
+vendor/
+node_modules/

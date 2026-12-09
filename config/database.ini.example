@@ -1,0 +1,9 @@
+; Hospital Management System
+; Database configuration
+
+db_host = "YOUR_RDS_ENDPOINT"
+db_port = "3306"
+db_name = "hospital_db"
+db_user = "hms_app"
+db_pass = "REPLACE_WITH_YOUR_PASSWORD"
+db_ssl_ca = "/etc/hms/global-bundle.pem"
